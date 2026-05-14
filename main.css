@@ -1,0 +1,33 @@
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+h1 {
+    margin: 0;
+    padding: 10px;
+    text-align: center;
+    font-family: 'Goldman';
+    background: darkred;
+    position: relative;
+    z-index: 1000;
+}
+
+#map {
+    flex: 1;
+}
+
+#profile {
+    height: 300px;
+    width: 100%;
+}
+
+canvas {
+    margin-top: 8px;
+    border: 1px solid #ccc;
+}
