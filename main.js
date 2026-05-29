@@ -161,3 +161,10 @@ loadGPX(
     "Schoko-Banane Eis in Hall"
 );
 
+// DRITTER TRACK
+loadGPX(
+    "29_05_2026_Sellrain.gpx",
+    "purple",
+    "Feierabend"
+);
+
